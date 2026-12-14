@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Cybersecurity Portfolio: Semester 1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="tabs">
+    <a href="#home" data-tab="home">Home</a>
+    <a href="#module1" data-tab="module1">Module 1</a>
+    <a href="#module2" data-tab="module2">Module 2</a>
+    <a href="#module3" data-tab="module3">Module 3</a>
+</nav>
+<main>
+<section id="home" class="tab">
+<h1 id="ap-cybersecurity-portfolio-semester-1">AP Cybersecurity
+Portfolio: Semester 1</h1>
+<p>Stanley Tang</p>
+<h2 id="professional-statement">Professional Statement</h2>
+<p>I like figuring out how systems are vulnerable and also how to
+protect them. This semester I learned how to spot phishing and other
+cyber attack threats, such as social engineering. I learned how to judge
+risk with the CIA triad, plan physical security in layers (via
+defence-in-depth), and set up firewall rules and network segments.
+Cybersecurity interests me because the growing field of artificial
+intelligence will create many more tools to both attack and defend
+systems.</p>
+<h2 id="skills-snapshot">Skills Snapshot</h2>
+<ul>
+<li><p>Spotting phishing and social engineering</p></li>
+<li><p>Checking for fake login pages and using MFA</p></li>
+<li><p>Staying safe on public Wi-Fi</p></li>
+<li><p>Risk assessment (threat, vulnerability, likelihood x
+impact)</p></li>
+<li><p>Physical access controls and defense in depth</p></li>
+<li><p>Network segmentation</p></li>
+<li><p>Firewall rules (allow/deny, rule order)</p></li>
+<li><p>Reading logs to spot attacks</p></li>
+<li><p>Python scripting</p></li>
+</ul>
+</section>
+<section id="module1" class="tab">
+<h1 id="module-1-introduction-to-security">Module 1: Introduction to
+Security</h1>
+<h2 id="big-picture">1. Big Picture</h2>
+<p><img loading="lazy" src="images/image23.png" /></p>
+<p>Most attacks in this module go after the person rather than the
+actual computer. If a message is rushing you or asking for passwords or
+money, stop right way.</p>
+<h2 id="key-terms">2. Key Terms</h2>
+<table style="width:97%;">
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 66%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Term</strong></th>
+<th style="text-align: left;"><strong>What it means</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Social engineering</strong></td>
+<td style="text-align: left;">Tricking a person into giving info or
+access instead of hacking the computer.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Phishing</strong></td>
+<td style="text-align: left;">A fake email or message that pretends to
+be someone you trust so you click a link or give info.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Spear phishing</strong></td>
+<td style="text-align: left;">Phishing aimed at one specific person,
+using details about them so it looks plausible.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Smishing / Vishing</strong></td>
+<td style="text-align: left;">Phishing by text message (smishing) or by
+phone call (vishing).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Pretexting</strong></td>
+<td style="text-align: left;">Making up a fake story, like "Hi, I'm from
+IT" to get someone to help you.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>MFA (multi-factor
+authentication)</strong></td>
+<td style="text-align: left;">Using 2 or more kinds of proof: something
+you know (password), have (phone), or are (fingerprint).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Typosquatting</strong></td>
+<td style="text-align: left;">Using a website name that looks almost
+right, like paypaI.com (with a capitalized i) instead of
+paypal.com.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>HTTPS</strong></td>
+<td style="text-align: left;">The connection is encrypted. It does not
+mean the site is real or safe.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Evil twin</strong></td>
+<td style="text-align: left;">A fake Wi-Fi hotspot with a real-sounding
+name, like "Starbucks_Free."</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>man-in-the-middle</strong></td>
+<td style="text-align: left;">An attacker sits between you and the
+website and can read or change what you send.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>VPN</strong></td>
+<td style="text-align: left;">Puts your internet traffic in an encrypted
+tunnel so people on the same Wi-Fi can't read it.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Deepfake</strong></td>
+<td style="text-align: left;">AI-made fake video or voice of a real
+person.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>AI in defense</strong></td>
+<td style="text-align: left;">Using AI to spot weird logins or traffic
+faster than a person could.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="handwritten-notes">3. Handwritten Notes</h2>
+<p><img loading="lazy" src="images/image2.jpg" /></p>
+<h2 id="classroom-slides">4. Classroom Slides</h2>
+<ul>
+<li><p>Social engineering / phishing slides: [<a
+href="https://docs.google.com/presentation/d/1hjzeuBqUnsHVI8zxvdFtGeQ58TMnoU9k3zatL_nhTqg/preview?slide=id.g3f742fac16e_0_0">LINK</a>]
+<img loading="lazy" src="images/image10.png" /></p></li>
+<li><p>Suspicious logins slides: [<a
+href="https://docs.google.com/presentation/d/1hjzeuBqUnsHVI8zxvdFtGeQ58TMnoU9k3zatL_nhTqg/preview?slide=id.g3f742fac16e_0_0">LINK</a>]
+<img loading="lazy" src="images/image13.png" /></p></li>
+<li><p>AI attacks and defense slides: [<a
+href="https://docs.google.com/presentation/d/11ywLfvPoz3EwP_SoXmSBIzJrNoNRy2OH6CVjks71yVs/preview?slide=id.g35f391192_00">LINK</a>]
+<img loading="lazy" src="images/image19.png" /></p></li>
+</ul>
+<h2 id="projects-labs">5. Projects &amp; Labs</h2>
+<h3 id="project-1">Project 1:</h3>
+<p>Indirect Prompt Injection Infographic [<a
+href="https://www.canva.com/design/DAHURGEP_EA/TS61JjIkqA0K-1rhWhwoyA/edit">LINK</a>]</p>
+<p><img loading="lazy" src="images/image26.png" /></p>
+<p><strong>What it did:</strong> After studying cybersecurity threats to
+hospitals, I made an infographic analyzing and describing one of the
+many possible threats to hospitals: Indirect prompt injection.</p>
+<h3 id="project-2">Project 2:</h3>
+<p>Python Security Operations Tool [<a
+href="https://drive.google.com/file/d/1KZhNDtL-2t4aD3WgW24KQhZ_P7sYIbrd/view">LINK</a>]</p>
+<p><img loading="lazy" src="images/image29.png" /></p>
+<p><strong>What it did:</strong> I made some python scripts to detect
+for cybersecurity threats like typosquatting/subdomain spoofing and used
+threat scores to check for urgency keywords that could be part of social
+engineering.</p>
+<h2 id="missed-quiz-questions">6. Missed Quiz Questions</h2>
+<p><img loading="lazy" src="images/image5.png" /></p>
+<p>Right answer: A student getting a teacher password and changing the
+grades for the last quiz.</p>
+<p>Why its right: Integrity in the CIA Triad means data is accurate,
+unaltered, and only modified by authorized users. Changing quiz grades
+is altering records without authorization.</p>
+<p><img loading="lazy" src="images/image12.png" /></p>
+<p>Right answer: The AI should isolate the affected systems to contain
+the threat while alerting the security team to manage the impact on
+operations.</p>
+<p>Why it's right: Isolating stops the ransomware from spreading
+immediately, while alerting lets humans manage the impact on patient
+care.</p>
+<h2 id="codehs-pages-to-revisit">7. CodeHS Pages to Revisit</h2>
+<ul>
+<li><strong>1.3.2 Social Engineering: Spotting the Scams:</strong> [<a
+href="https://codehs.com/student/7750770/section/897253/assignment/224650056">LINK</a>]</li>
+</ul>
+<p>Why: Lots of questions ask for signs of an attack, and social
+engineering is a big one.</p>
+<p><img loading="lazy" src="images/image18.png" /></p>
+<ul>
+<li><strong>1.6.4 AI-Enhanced Hacking:</strong> [<a
+href="https://codehs.com/student/7750770/section/897253/assignment/224650092">LINK</a>]
+<img loading="lazy" src="images/image27.png" /></li>
+</ul>
+<p>Why: AI is a big part of this unit, and remembering what it can power
+is probably gonna be important.</p>
+<h2 id="outside-resources">8. Outside Resources</h2>
+<ul>
+<li><a
+href="https://www.cisa.gov/secure-our-world/recognize-and-report-phishing">CISA:
+Recognize and Report Phishing</a></li>
+</ul>
+<p>Short government page that lists the common signs of phishing and the
+3 steps: recognize, report, delete.</p>
+<ul>
+<li><a href="https://phishingquiz.withgoogle.com/">Jigsaw (Google)
+Phishing Quiz</a></li>
+</ul>
+<p>Shows you real-looking emails and you guess if each one is
+phishing.</p>
+<ul>
+<li><a
+href="https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know">FTC:
+Are Public Wi-Fi Networks Safe?</a></li>
+</ul>
+<p>Explains why most sites are encrypted now, but you still need strong
+passwords, MFA, + updates on public Wi-Fi.</p>
+<h2 id="ap-skill-check-1-emerging-4-refining">9. AP Skill Check (1 =
+Emerging, 4 = Refining)</h2>
+<table style="width:97%;">
+<colgroup>
+<col style="width: 22%" />
+<col style="width: 47%" />
+<col style="width: 27%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Skill</strong></th>
+<th style="text-align: left;"><strong>What it means</strong></th>
+<th><strong>My rating (1-4)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Analyze Risk</strong></td>
+<td style="text-align: left;">Figure out what could go wrong, how likely
+it is, and how bad it would be</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Mitigate Risk</strong></td>
+<td style="text-align: left;">Pick controls that stop or lower the
+risk</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Detect Attacks</strong></td>
+<td style="text-align: left;">Notice when an attack is happening (logs,
+alerts, cameras)</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="module2" class="tab">
+<h1 id="module-2-securing-spaces">Module 2: Securing Spaces</h1>
+<h2 id="big-picture">1. Big Picture</h2>
+<p><img loading="lazy" src="images/image17.png" /></p>
+<p>Risk = how likely x how bad. Use layers of defence (defense in depth)
+so if one control fails, the system doesn't let someone all the way
+in.</p>
+<h2 id="key-terms">2. Key Terms</h2>
+<table style="width:97%;">
+<colgroup>
+<col style="width: 28%" />
+<col style="width: 68%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Term</strong></th>
+<th style="text-align: left;"><strong>What it means</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Asset</strong></td>
+<td style="text-align: left;">Anything worth protecting: data, devices,
+buildings, people.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Threat</strong></td>
+<td style="text-align: left;">Something or someone that could cause
+harm.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Vulnerability</strong></td>
+<td style="text-align: left;">A weak spot, like a door that doesn't
+lock.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Risk</strong></td>
+<td style="text-align: left;">How likely something bad is to happen and
+how bad it would be (likelihood x impact).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>CIA triad</strong></td>
+<td style="text-align: left;">The 3 goals of security: Confidentiality,
+Integrity, Availability.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Confidentiality</strong></td>
+<td style="text-align: left;">Only the right people can see the
+info.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Integrity</strong></td>
+<td style="text-align: left;">The info doesn't get changed by someone
+who shouldn't change it.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Availability</strong></td>
+<td style="text-align: left;">Systems and info are there when people
+need them.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Security control</strong></td>
+<td style="text-align: left;">Anything that lowers risk, like a lock, a
+password rule, or a camera.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Physical / technical / managerial
+controls</strong></td>
+<td style="text-align: left;">Physical = locks and fences. Technical =
+software like firewalls. Managerial = rules and policies.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Preventive / deterrent /
+detective</strong></td>
+<td style="text-align: left;">Preventive stops (lock). Deterrent scares
+people off (sign, lights). Detective notices (camera, alarm).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Defense in depth</strong></td>
+<td style="text-align: left;">Using many layers of security so if one
+fails, the next one still helps.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Tailgating</strong></td>
+<td style="text-align: left;">Following someone through a secure door
+without using your own badge.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Access control
+vestibule</strong></td>
+<td style="text-align: left;">Two doors where only one opens at a time,
+so people can't sneak in behind you.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Shoulder surfing</strong></td>
+<td style="text-align: left;">Looking over someone's shoulder to see
+their screen or password.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Least privilege</strong></td>
+<td style="text-align: left;">Give people only the access they need and
+nothing more.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="handwritten-notes">3. Handwritten Notes</h2>
+<p><img loading="lazy" src="images/image9.jpg" /></p>
+<h2 id="classroom-slides">4. Classroom Slides</h2>
+<ul>
+<li><p>Psychological triggers of social engineering: [<a
+href="https://docs.google.com/presentation/d/1RrmdGoPqBM-7ye0Is6WU4zPwt_weh-vZL-5PXsjGmU0/preview?slide=id.g37ce3203687_0_273">LINK</a>]
+<img loading="lazy" src="images/image28.png" /></p></li>
+<li><p>Physical attacks slides: [<a
+href="https://docs.google.com/presentation/d/1RrmdGoPqBM-7ye0Is6WU4zPwt_weh-vZL-5PXsjGmU0/preview">LINK</a>]</p></li>
+</ul>
+<p><img loading="lazy" src="images/image20.png" /></p>
+<ul>
+<li>Defense in depth slides: [<a
+href="https://pausd.schoology.com/course/8465866801/materials/link/view/8568191413">LINK</a>]</li>
+</ul>
+<p><img loading="lazy" src="images/image4.png" /></p>
+<h2 id="projects-labs">5. Projects &amp; Labs</h2>
+<h3 id="project-1">Project 1:</h3>
+<p>Securing Spaces Architecture [<a
+href="https://drive.google.com/file/d/1z40IS05mjCSlYpekmenFRPLIEdAfAtvX/view">LINK</a>]</p>
+<p><img loading="lazy" src="images/image30.png" /></p>
+<p><strong>What it did:</strong> I drew a blueprint of my house and
+found vulnerabilities where an attacker could create harm.</p>
+<h3 id="project-2">Project 2:</h3>
+<p>Securing Spaces Presentation [<a
+href="https://docs.google.com/presentation/d/1VQMUrWrTOyRJMyqbFUXBPHwvHOrZKkLF6tD5sXXwgSE/edit?slide=id.p#slide=id.p">LINK</a>]</p>
+<p><img loading="lazy" src="images/image16.png" /></p>
+<p><strong>What it did:</strong> Me and my group made a blueprint of
+FOPAL Library and identified three vulnerabilities with the current
+setup as well as three possible controls to aid these
+vulnerabilities.</p>
+<h2 id="missed-quiz-questions">6. Missed Quiz Questions</h2>
+<p><img loading="lazy" src="images/image11.png" /></p>
+<p>Right answer: Both detect and prevent all types of malware; the only
+difference is in the name.</p>
+<p>Why its right: Modern antivirus covers all malware (ransomware,
+trojans, spyware, etc.), making the terms interchangeable.</p>
+<p><img loading="lazy" src="images/image8.png" /></p>
+<p>Right answer: Moderate risk, because the noncritical equipment could
+serve as a foothold to access other resources.</p>
+<p>Why its right: An unlocked closet gives access to internal network
+hardware that attackers can pivot from.</p>
+<h2 id="codehs-pages-to-revisit">7. CodeHS Pages to Revisit</h2>
+<ul>
+<li><strong>2.7.5 Residual Risk and the Cost of Security:</strong> [<a
+href="https://codehs.com/student/7750770/section/897253/assignment/224650186">LINK</a>]</li>
+</ul>
+<p><img loading="lazy" src="images/image33.png" /></p>
+<p>Why: Residual risk is a concept that will definitely be tested since
+it goes beyond simply cybersecurity, you also have to consider economic
+perspectives.</p>
+<ul>
+<li><strong>2.12.3 Risk Levels from Physical Vulnerabilities:</strong>
+[<a
+href="https://codehs.com/student/7750770/section/897253/assignment/224650230">LINK</a>]</li>
+</ul>
+<p><img loading="lazy" src="images/image32.png" /></p>
+<p>Why: Refresher on risk levels and calculation of risk</p>
+<h2 id="outside-resources">8. Outside Resources</h2>
+<ul>
+<li><a
+href="https://www.fortinet.com/resources/cyberglossary/cia-triad">Fortinet:
+What is the CIA Triad?</a></li>
+</ul>
+<p>Explains each part of CIA with examples, like encryption for
+confidentiality, hashing for integrity, and backups for
+availability.</p>
+<ul>
+<li><a
+href="https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/physical-security-comptia-security/">Professor
+Messer: Physical Security (Security+ 1.2)</a></li>
+</ul>
+<p>Free video that walks through physical security tools like barriers,
+cameras, guards, and access badges.</p>
+<h2 id="ap-skill-check-1-emerging-4-refining">9. AP Skill Check (1 =
+Emerging, 4 = Refining)</h2>
+<table style="width:97%;">
+<colgroup>
+<col style="width: 22%" />
+<col style="width: 47%" />
+<col style="width: 27%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Skill</strong></th>
+<th style="text-align: left;"><strong>What it means</strong></th>
+<th><strong>My rating (1-4)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Analyze Risk</strong></td>
+<td style="text-align: left;">Figure out what could go wrong, how likely
+it is, and how bad it would be</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Mitigate Risk</strong></td>
+<td style="text-align: left;">Pick controls that stop or lower the
+risk</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Detect Attacks</strong></td>
+<td style="text-align: left;">Notice when an attack is happening (logs,
+alerts, cameras)</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="module3" class="tab">
+<h1 id="module-3-securing-networks">Module 3: Securing Networks</h1>
+<h2 id="big-picture">1. Big Picture</h2>
+<p><img loading="lazy" src="images/image1.png" /></p>
+<p>Network segmentation and design: Split the network into parts, put a
+firewall between them, and read the logs to catch anything weird.</p>
+<h2 id="key-terms">2. Key Terms</h2>
+<table style="width:97%;">
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 70%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Term</strong></th>
+<th style="text-align: left;"><strong>What it means (my
+words)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Network</strong></td>
+<td style="text-align: left;">Devices connected so they can share
+data.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Attack surface</strong></td>
+<td style="text-align: left;">All the places an attacker could try to
+get in. More devices = bigger attack surface.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Port</strong></td>
+<td style="text-align: left;">A numbered door on a device for a service.
+80 = HTTP, 443 = HTTPS, 22 = SSH.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Port scan</strong></td>
+<td style="text-align: left;">Checking a device to see which ports are
+open (attackers do this to find a way in).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>DoS / DDoS</strong></td>
+<td style="text-align: left;">Flooding a system with traffic so real
+users can't use it. DDoS uses many computers.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Lateral movement</strong></td>
+<td style="text-align: left;">After getting in, the attacker moves from
+one device to others on the network.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Rogue access point</strong></td>
+<td style="text-align: left;">A Wi-Fi device someone plugs in without
+permission.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>WPA2 / WPA3</strong></td>
+<td style="text-align: left;">Wi-Fi encryption. WPA3 is newer and
+stronger.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Managerial controls
+(networks)</strong></td>
+<td style="text-align: left;">Rules and policies, like an acceptable use
+policy or training staff.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Segmentation</strong></td>
+<td style="text-align: left;">Splitting a network into smaller parts so
+an attacker can't reach everything.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>VLAN</strong></td>
+<td style="text-align: left;">A way to split one physical network into
+separate virtual networks.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>DMZ (screened
+subnet)</strong></td>
+<td style="text-align: left;">A separate zone for public servers, like a
+website, so the inside network stays protected.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Firewall</strong></td>
+<td style="text-align: left;">Checks traffic and allows or blocks it
+based on rules.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>ACL / firewall rules</strong></td>
+<td style="text-align: left;">A list of allow/deny rules read top to
+bottom. First match wins. Anything that matches nothing gets denied
+(implicit deny).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Stateless vs
+stateful</strong></td>
+<td style="text-align: left;">Stateless checks each packet alone.
+Stateful remembers connections and lets replies back in.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Logs</strong></td>
+<td style="text-align: left;">Records of what happened on a system, like
+logins and connections.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>IDS vs IPS</strong></td>
+<td style="text-align: left;">IDS spots an attack and sends an alert.
+IPS spots it and also blocks it.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="handwritten-notes">3. Handwritten Notes</h2>
+<p><img loading="lazy" src="images/image6.jpg" /></p>
+<h2 id="classroom-slides">4. Classroom Slides</h2>
+<ul>
+<li><p>Protecting against DoS/DDoS: [<a
+href="https://docs.google.com/presentation/d/1pE5PS_2PdMylMijpUo1UBzNYC3vQ08EayKyWFSefb6A/preview?slide=id.g35f391192_00">LINK</a>]
+<img loading="lazy" src="images/image14.png" /></p></li>
+<li><p>Segmentation and firewalls slides: [<a
+href="https://docs.google.com/presentation/d/1yh0jBho0q_pvKSxT6EWkI2r0SwcNz8lXM3xqzPGBYMU/preview?slide=id.p2">LINK</a>]
+<img loading="lazy" src="images/image31.png" /></p></li>
+<li><p>Tools for detecting network attacks slides: [<a
+href="https://docs.google.com/presentation/d/1pcv_t7WfqTt5wF1IE53eDyqmbLZ_wwYggCNeuSGomE8/preview?slide=id.g350df2acfd3_0_867">LINK</a>]</p></li>
+</ul>
+<p><img loading="lazy" src="images/image15.png" /></p>
+<h2 id="projects-labs">5. Projects &amp; Labs</h2>
+<h3 id="project-1">Project 1:</h3>
+<p>Cyberattack presentation - Shamoon (2012) [<a
+href="https://docs.google.com/presentation/d/1rxUX67B4TQgPzxuf8V_pb-aFLyo_cZNpqjvQ8PbwnKg/edit?slide=id.g1e932d62275_0_122#slide=id.g1e932d62275_0_122">LINK</a>]</p>
+<p><img loading="lazy" src="images/image25.png" /></p>
+<p><strong>What it did:</strong> I researched the 2012 Shamoon
+cyberattack and gave an in-depth presentation on what occurred as well
+as possible controls they could have implemented to mitigate
+damages.</p>
+<h3 id="project-2">Project 2:</h3>
+<p>Visual Policy &amp; Topology project [<a
+href="https://pausd.schoology.com/assignments/8653544235/mydocument">LINK</a>]</p>
+<p><img loading="lazy" src="images/image7.png" /></p>
+<p><strong>What it did:</strong> I created a diagram of a hospital
+networks' topology and analyzed how a possible attacker could move
+through the system and how a possible defender could block the
+attacker.</p>
+<h2 id="missed-quiz-questions">6. Missed Quiz Questions</h2>
+<p><img loading="lazy" src="images/image22.png" /></p>
+<p>Right answer: isolate traffic to contain potential breaches</p>
+<p>Why its right: VLANs segment networks to limit lateral movement (they
+don't encrypt traffic).</p>
+<p><img loading="lazy" src="images/image3.png" /></p>
+<p>Right answer: Disabling beacon frame broadcasting: wireless security
+policy</p>
+<p>Why its right: Beacon frames are a Wi-Fi (wireless) broadcast
+feature, whereas port security is switch-level and edge firewalls are
+perimeter/network-edge.</p>
+<h2 id="codehs-pages-to-revisit">7. CodeHS Pages to Revisit</h2>
+<ul>
+<li><strong>3.4.5 Spot the Vulnerability Self-Check: Firewalls:</strong>
+[<a
+href="https://codehs.com/student/7750770/section/897253/assignment/224650299">LINK</a>]
+<img loading="lazy" src="images/image21.png" /></li>
+</ul>
+<p>Why: Good practice for identifying the possible vulnerability</p>
+<ul>
+<li><strong>3.16.1 Detection Methods:</strong> [<a
+href="https://codehs.com/student/7750770/section/897253/assignment/224650388">LINK</a>]</li>
+</ul>
+<p><img loading="lazy" src="images/image24.png" /></p>
+<p>Why: These three detection methods for types of software detection is
+something I missed on the quiz, so I want to practice them again.</p>
+<h2 id="outside-resources">8. Outside Resources</h2>
+<ul>
+<li><a
+href="https://www.cloudflare.com/learning/security/what-is-a-firewall/">Cloudflare:
+What is a Firewall?</a></li>
+</ul>
+<p>explanation of what a firewall does and the different types, like
+stateful and next-generation.</p>
+<ul>
+<li><a
+href="https://www.cloudflare.com/learning/access-management/what-is-network-segmentation/">Cloudflare:
+What is Network Segmentation?</a></li>
+</ul>
+<p>Explains why you split a network up and how it stops lateral
+movement. Covers VLANs and subnets.</p>
+<ul>
+<li><a
+href="https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/firewalls-sy0-701/">Professor
+Messer: Firewalls (Security+ 4.5)</a></li>
+</ul>
+<p>Free video on firewall rules, next-generation firewalls, and screened
+subnets.</p>
+<h2 id="ap-skill-check-1-emerging-4-refining">9. AP Skill Check (1 =
+Emerging, 4 = Refining)</h2>
+<table style="width:97%;">
+<colgroup>
+<col style="width: 22%" />
+<col style="width: 47%" />
+<col style="width: 27%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Skill</strong></th>
+<th style="text-align: left;"><strong>What it means</strong></th>
+<th><strong>My rating (1-4)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Analyze Risk</strong></td>
+<td style="text-align: left;">Figure out what could go wrong, how likely
+it is, and how bad it would be</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Mitigate Risk</strong></td>
+<td style="text-align: left;">Pick controls that stop or lower the
+risk</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Detect Attacks</strong></td>
+<td style="text-align: left;">Notice when an attack is happening (logs,
+alerts, cameras)</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+</section>
+</main>
+<script>
+function show() {
+  var id = location.hash.slice(1) || "home";
+  if (!document.getElementById(id)) id = "home";
+  document.querySelectorAll(".tab").forEach(function (s) { s.hidden = s.id !== id; });
+  document.querySelectorAll(".tabs a").forEach(function (a) {
+    a.classList.toggle("selected", a.dataset.tab === id);
+  });
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", show);
+show();
+</script>
+</body>
+</html>
